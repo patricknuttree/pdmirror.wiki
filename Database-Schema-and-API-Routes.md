@@ -1,6 +1,6 @@
 ## Database Schema and API Routes
 
-
+![Database Schema](https://github.com/patricknuttree/pdmirror/blob/main/wiki/wiki_images/schema1.png)
 
 
 * Police Department:
