@@ -6,7 +6,7 @@
 * Police Department:
     - GET /api/department/:id -> Allows users to view a department and the reviews on it.
 
-* Posts
+* Reflections
     - POST /api/department/:id/post -> Allows a user to create a post on a department.
     - PUT /api/department/:id/post/:id -> Allows a user to update their post.
     - GET /api/post/:id -> This will all a user to view the post and any comments on it.
